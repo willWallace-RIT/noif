@@ -1,5 +1,7 @@
 [shadertoy](https://www.shadertoy.com/view/tfcXzr)
 
+
+![shader](./InShot_20261130_075913145.gif)
 noif spatial algorithm
 
 uses the diagonal of a screen to create a box of a position and size using a proportional height and width in relation to the screen.
