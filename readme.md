@@ -15,6 +15,8 @@ it currently supports two boxes but may support more using some customization.
 
 (this is a 2D prototype. while 3D is possible it was not in my scope of open source support)
 
+((the collision check calculation is particularly more useful for quadtree/octree calculations))
+
 NORTHBOT
 (will)
 
