@@ -9,6 +9,8 @@ noif spatial algorithm
 uses the diagonal of a screen to create a box of a position and size using a proportional height and width in relation to the screen.
 the code avoid if and uses mults,subtracts and bit shifting to detect overlap of the fairly approximated bounding box centered on the diagonal.
 
+![visualizer of code](https://github.com/willWallace-RIT/noif/blob/main/1796049238115.gif)
+
 The algorithm recurses the usage of subs and shifting to create a OR gate with math operator only comparisons.
 
 it currently supports two boxes but may support more using some customization.
