@@ -71,6 +71,18 @@ Noif replaces these with **bitwise arithmetic**:
 mask = ((x1 - x2) | (x2 + w2 - x1 - w1)) >= 0;
 ```
 
+noif does this by converting ```<``` (and ```>=```) check to a float 1 or 0
+```<``` can be represented by a function the takes the signed difference of
+```x1``` and ```x2``` and bitshifts so that the negative bit is in the ones 
+place.
+
+```or``` operation is then represented by a difference operation of
+a arbitrary decimal and the sum of numbers representing logical again
+bit shifted so that the negative bit is in the ones place.
+
+the action enclosed in an ```if``` statement is then handled by a lerp.
+
+
 - **Shifts and OR gates** convert overlap conditions into a binary mask of `0` or `1`.
 - Approximate arithmetic avoids divisions and floating-point operations.
 
