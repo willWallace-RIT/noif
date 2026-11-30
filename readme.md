@@ -82,6 +82,13 @@ bit shifted so that the negative bit is in the ones place.
 
 the action enclosed in an ```if``` statement is then handled by a lerp.
 
+divides have been been replaced with an approximation. 
+
+the result is is an approximated assessment of collision
+that is noticeably cheaper for a noteworthy subset of cases.
+
+(take into account the general operation unit cost of 
+1-2 logic; 2 adds; 4 mult; 10 divide; 20 if; sqrt atrocity)
 
 - **Shifts and OR gates** convert overlap conditions into a binary mask of `0` or `1`.
 - Approximate arithmetic avoids divisions and floating-point operations.
